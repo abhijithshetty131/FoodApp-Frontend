@@ -1,0 +1,57 @@
+/* Basic setup */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+  }
+  
+/* Social media icons container */
+.social-icons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+  }
+  
+  /* Circular icon styles */
+  .icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
+  
+  /* Individual social media colors */
+  .facebook {
+    background-color: #3b5998;
+  }
+  
+  .twitter {
+    background-color: #1da1f2;
+  }
+  
+  .instagram {
+    background: radial-gradient(circle, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  }
+  
+  .linkedin {
+    background-color: #0077b5;
+  }
+  
+  /* Hover effect */
+  .icon:hover {
+    transform: scale(1.1);
+    filter: brightness(1.2);
+  }
+  

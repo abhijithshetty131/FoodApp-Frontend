@@ -1,0 +1,30 @@
+.Btn-container{
+    background-image: url(/src/assets/images/background.avif);
+    background-size: cover; 
+    background-position: center;
+    
+}
+.centerDiv{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 100vh;
+    width: 100%;
+}
+.btn-group {
+    display: flex;
+    width: 100%;
+}
+.loginCommonBtn {
+    width: 25%;
+    padding: 20px;
+    border: 2px #000f3b solid;
+    border-radius: 12px;
+    margin: 20px;
+    box-shadow: aliceblue 6px 6px 13px 0px;
+    margin: 0 auto;
+    background: #000004;
+    font-size: 20px;
+    color: #ffffff;
+
+}

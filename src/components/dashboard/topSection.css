@@ -1,0 +1,39 @@
+img.logoImage {
+    width: 120px;
+    border-radius: 50%;
+}
+
+.topSectionContainer {
+    display: inline-flex;
+    align-items: center;
+    width: 100%;
+    padding: 0 10%;
+    background: #0f0f0f;
+}
+
+.sideProfile {
+    display: flex;
+    /* justify-content: right; */
+    /* float: right; */
+    margin-left: auto;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.logoContainer {
+    float: left;
+}
+
+.dashboardContainer {
+    /* padding: 0 50px; */
+}
+
+p.sideMyAccount {
+    padding: 10px 20px;
+}
+
+p.sideRegisterLogin {
+    padding: 10px 20px;
+    border: 1px #ffffff solid;
+    border-radius: 20px;
+}
