@@ -1,8 +1,27 @@
-import { useState } from "react";
-import OtpInput from "react-otp-input";
+import React, { useState, useEffect } from "react";
+import CustomOtpInput from "./CustomOtpInput";
+
+const OTP_LENGTH = 6;
 
 const OtpForm = ({ setSignupStep }) => {
-  const [otp, setOtp] = useState("");
+  const [otp, setOtp] = useState(Array(OTP_LENGTH).fill(""));
+  const [submitStatus, setSubmitStatus] = useState(false);
+
+  useEffect(() => {
+    // When all digits are entered
+    if (otp.every((digit) => digit !== "")) {
+      const otpValue = otp.join("");
+      console.log("OTP entered:", otpValue);
+      // Add validation logic here
+      setSubmitStatus(true);
+    }
+    console.log("Current OTP:", otp.join(""));
+  }, [otp]);
+
+  const signupSubmitHandler = (e) => {
+    e.preventDefault();
+    console.log("submitted");
+  };
 
   return (
     <>
@@ -13,17 +32,10 @@ const OtpForm = ({ setSignupStep }) => {
 
           <div className="separator" />
           <div className="otpContainer">
-            <OtpInput
-              value={otp}
-              onChange={setOtp}
-              numInputs={6}
-              renderSeparator={<span>-</span>}
-              inputStyle="otp-input"
-              renderInput={(props) => <input {...props} />}
-            />
+            <CustomOtpInput length={OTP_LENGTH} value={otp} onChange={setOtp} />
           </div>
 
-          <div className="clearfix">
+          <div className="form-actions">
             <button
               type="button"
               className="cancelbtn formSubmitBtn"
@@ -34,7 +46,8 @@ const OtpForm = ({ setSignupStep }) => {
             <button
               type="submit"
               className="signupbtn formSubmitBtn"
-              onClick={(e) => e.preventDefault()}
+              onClick={signupSubmitHandler}
+              disabled={submitStatus}
             >
               Sign Up
             </button>

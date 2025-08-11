@@ -1,0 +1,157 @@
+/* Backgrounds */
+.signup-bg,
+.login-bg {
+  height: 100vh;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1da1f2 0%, #3b5998 100%);
+}
+
+.signup-bg::before,
+.login-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.18;
+  background-image: url("https://www.transparenttextures.com/patterns/cubes.png");
+}
+
+/* Card Styles */
+.card,
+.login-card,
+.signup-card {
+  background: rgba(255, 255, 255, 0.98);
+  border-radius: 28px;
+  box-shadow: 0 12px 36px rgba(30, 161, 242, 0.15);
+  padding: 20px 32px;
+  min-width: 340px;
+  max-width: 400px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* Headings */
+.card-title,
+.login-title,
+.signup-title {
+  font-size: 2.3rem;
+  color: #222e50;
+  font-weight: 800;
+  margin: 0px;
+  letter-spacing: 1px;
+}
+
+/* Subtitle */
+.card-subtitle {
+  color: #3b5998;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+/* Form Group */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+/* Labels */
+.form-label {
+  display: block; /* Ensures margin-bottom works */
+  color: #1da1f2;
+  font-weight: 700;
+  margin-bottom: 8px;
+  font-size: 1.05rem;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1.5px solid #b0b8c1;
+  font-size: 1rem;
+  background: #f6f8fb;
+  color: #222e50;
+  box-shadow: 0 2px 8px rgba(30, 161, 242, 0.07);
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+  border-color: #1da1f2;
+  box-shadow: 0 0 8px #1da1f2;
+  outline: none;
+  background: #fff;
+}
+
+/* Actions */
+.form-actions {
+  display: flex;
+  gap: 16px; /* Adjust the gap as needed */
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.form-actions button,
+.formSubmitBtn {
+  flex: 1 1 0; /* Make buttons grow equally */
+  min-width: 120px;
+  background: linear-gradient(90deg, #1da1f2 0%, #3b5998 100%);
+  color: #fff;
+  border: none;
+  border-radius: 16px;
+  padding: 12px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(30, 161, 242, 0.12);
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.form-actions button:hover,
+.formSubmitBtn:hover {
+  background: linear-gradient(90deg, #3b5998 0%, #1da1f2 100%);
+  transform: scale(1.05);
+}
+
+/* Prompt Text */
+.prompt-text {
+  color: #222e50;
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+.prompt-link {
+  color: #1da1f2;
+  text-decoration: underline;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Terms Link */
+.terms-link {
+  color: #3b5998;
+  text-decoration: underline;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.otpContainer {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0px;
+}
+
+

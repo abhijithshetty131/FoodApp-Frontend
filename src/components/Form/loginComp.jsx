@@ -28,7 +28,7 @@ const LoginComp = () => {
     <>
       <form>
         <div className="loginFormContainer loginSignup">
-          <div className="formMainText">Login</div>
+          <h3 className="formMainText">Login</h3>
           <p className="formSubText">
             Don&apos;t have an account?{" "}
             <span
@@ -43,30 +43,33 @@ const LoginComp = () => {
             </span>
           </p>
           <div className="separator" />
-
-          <label htmlFor="email">
-            <b>Email</b>
-          </label>
-          <input
-            type="text"
-            placeholder="Enter Email"
-            name="email"
-            onChange={handleLoginChange}
-            required
-          />
-
-          <label htmlFor="psw">
-            <b>Password</b>
-          </label>
-          <input
-            type="password"
-            placeholder="Enter Password"
-            name="password"
-            onChange={handleLoginChange}
-            required
-          />
-
-          <div className="clearfix">
+          <div className="form-group">
+            <label className="form-label" htmlFor="email">
+              Email
+            </label>
+            <input
+              id="email"
+              type="text"
+              placeholder="Enter Email"
+              name="email"
+              onChange={handleLoginChange}
+              required
+            />
+          </div>
+          <div className="form-group">
+            <label className="form-label" htmlFor="password">
+              Password
+            </label>
+            <input
+              id="password"
+              type="password"
+              placeholder="Enter Password"
+              name="password"
+              onChange={handleLoginChange}
+              required
+            />
+          </div>
+          <div className="form-actions">
             <button type="button" className="cancelbtn formSubmitBtn">
               Cancel
             </button>
